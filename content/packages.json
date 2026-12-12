@@ -1,0 +1,122 @@
+[
+  {
+    "id": "package-1",
+    "slug": "package-1",
+    "name": "[PLACEHOLDER]",
+    "tagline": "[PLACEHOLDER]",
+    "targetClient": "[PLACEHOLDER]",
+    "description": "[PLACEHOLDER]",
+    "includes": ["[PLACEHOLDER]"],
+    "deliverables": ["[PLACEHOLDER]"],
+    "duration": "[PLACEHOLDER]",
+    "rate": {
+      "amount": null,
+      "currency": "[PLACEHOLDER]",
+      "unit": "[PLACEHOLDER]",
+      "note": "[PLACEHOLDER]"
+    },
+    "colour": "[PLACEHOLDER]",
+    "cta": "[PLACEHOLDER]",
+    "published": false
+  },
+  {
+    "id": "package-2",
+    "slug": "package-2",
+    "name": "[PLACEHOLDER]",
+    "tagline": "[PLACEHOLDER]",
+    "targetClient": "[PLACEHOLDER]",
+    "description": "[PLACEHOLDER]",
+    "includes": ["[PLACEHOLDER]"],
+    "deliverables": ["[PLACEHOLDER]"],
+    "duration": "[PLACEHOLDER]",
+    "rate": {
+      "amount": null,
+      "currency": "[PLACEHOLDER]",
+      "unit": "[PLACEHOLDER]",
+      "note": "[PLACEHOLDER]"
+    },
+    "colour": "[PLACEHOLDER]",
+    "cta": "[PLACEHOLDER]",
+    "published": false
+  },
+  {
+    "id": "package-3",
+    "slug": "package-3",
+    "name": "[PLACEHOLDER]",
+    "tagline": "[PLACEHOLDER]",
+    "targetClient": "[PLACEHOLDER]",
+    "description": "[PLACEHOLDER]",
+    "includes": ["[PLACEHOLDER]"],
+    "deliverables": ["[PLACEHOLDER]"],
+    "duration": "[PLACEHOLDER]",
+    "rate": {
+      "amount": null,
+      "currency": "[PLACEHOLDER]",
+      "unit": "[PLACEHOLDER]",
+      "note": "[PLACEHOLDER]"
+    },
+    "colour": "[PLACEHOLDER]",
+    "cta": "[PLACEHOLDER]",
+    "published": false
+  },
+  {
+    "id": "package-4",
+    "slug": "package-4",
+    "name": "[PLACEHOLDER]",
+    "tagline": "[PLACEHOLDER]",
+    "targetClient": "[PLACEHOLDER]",
+    "description": "[PLACEHOLDER]",
+    "includes": ["[PLACEHOLDER]"],
+    "deliverables": ["[PLACEHOLDER]"],
+    "duration": "[PLACEHOLDER]",
+    "rate": {
+      "amount": null,
+      "currency": "[PLACEHOLDER]",
+      "unit": "[PLACEHOLDER]",
+      "note": "[PLACEHOLDER]"
+    },
+    "colour": "[PLACEHOLDER: green hex]",
+    "cta": "[PLACEHOLDER]",
+    "published": false
+  },
+  {
+    "id": "package-5",
+    "slug": "package-5",
+    "name": "[PLACEHOLDER]",
+    "tagline": "[PLACEHOLDER]",
+    "targetClient": "[PLACEHOLDER]",
+    "description": "[PLACEHOLDER]",
+    "includes": ["[PLACEHOLDER]"],
+    "deliverables": ["[PLACEHOLDER]"],
+    "duration": "[PLACEHOLDER]",
+    "rate": {
+      "amount": null,
+      "currency": "[PLACEHOLDER]",
+      "unit": "[PLACEHOLDER]",
+      "note": "[PLACEHOLDER]"
+    },
+    "colour": "[PLACEHOLDER]",
+    "cta": "[PLACEHOLDER]",
+    "published": false
+  },
+  {
+    "id": "package-6",
+    "slug": "package-6",
+    "name": "[PLACEHOLDER]",
+    "tagline": "[PLACEHOLDER]",
+    "targetClient": "[PLACEHOLDER]",
+    "description": "[PLACEHOLDER]",
+    "includes": ["[PLACEHOLDER]"],
+    "deliverables": ["[PLACEHOLDER]"],
+    "duration": "[PLACEHOLDER]",
+    "rate": {
+      "amount": null,
+      "currency": "[PLACEHOLDER]",
+      "unit": "[PLACEHOLDER]",
+      "note": "[PLACEHOLDER]"
+    },
+    "colour": "[PLACEHOLDER]",
+    "cta": "[PLACEHOLDER]",
+    "published": false
+  }
+]

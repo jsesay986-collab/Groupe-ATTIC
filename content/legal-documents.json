@@ -1,0 +1,111 @@
+[
+  {
+    "id": "legal-notice",
+    "slug": "legal-notice",
+    "name": "Legal Notice",
+    "status": "pending-approval",
+    "lastUpdated": "[DATE]",
+    "appendix": "A",
+    "clauses": [
+      { "number": 1, "text": "The site [SITE_URL] is published by [PUBLISHER_NAME], Founder, President and Chief Executive Officer, Legal Representative of the company ATTIC SAS, a consulting firm in Management, Financial Engineering and Legal Engineering." },
+      { "number": 2, "text": "It is operated by the said company, a simplified joint-stock company (société par actions simplifiée), registered with the Dakar RCCM under number [RCCM], NINEA [NINEA], with its registered office at [REGISTERED_OFFICE_ADDRESS]." },
+      { "number": 3, "text": "The said executive alone combines the functions of Presidency and General Management, in accordance with the articles of association." },
+      { "number": 4, "text": "Contact: [E-mail address] / [Telephone / WhatsApp]." },
+      { "number": 5, "text": "Hosting: [Name], registered office at [Address], [Country]." },
+      { "number": 6, "text": "Design and technical production: [Provider name], [Address], [Country]." },
+      { "number": 7, "text": "The service provider is neither the publisher, the publication director nor the legal representative of the site. It was involved only in the design and technical production, on the instructions of the Publisher. It holds no rights over the content, emblem, name or brand identity, which remain the exclusive property of the Publisher and of the company ATTIC SAS." },
+      { "number": 10, "text": "The information published is provided for guidance only. It does not constitute legal, tax or financial advice, nor a substitute for personalised support." },
+      { "number": 11, "text": "The company cannot be held liable for any misinterpretation or unsupervised use of the said information." },
+      { "number": 12, "text": "The company operates exclusively as a consulting and strategic support firm." },
+      { "number": 13, "text": "It does not certify accounts and does not carry out the professions regulated by ONECCA." },
+      { "number": 14, "text": "It does not draw up any authentic instruments and does not practise as a notary, lawyer, bailiff or court clerk." },
+      { "number": 15, "text": "It does not represent or defend clients before the courts, except under a special, precise and written mandate, within a strictly limited scope, without encroaching on reserved professions." },
+      { "number": 16, "text": "Where the assignment requires, it refers the client to the authorised practitioner and may provide support, within a written and predefined scope, in compliance with the rules of each profession." }
+    ]
+  },
+  {
+    "id": "intellectual-property",
+    "slug": "intellectual-property",
+    "name": "Intellectual Property",
+    "status": "pending-approval",
+    "lastUpdated": "[DATE]",
+    "appendix": "A",
+    "clauses": [
+      { "number": 8, "text": "(Intellectual Property) All content, texts, logos, the African Granary on Stilts emblem, graphics, photographs and the brand colours Institutional Navy Blue #0A1931, Pure White #FFFFFF and Antique Gold #B9975B, are used by the Company and the GROUP under exclusive Licence." },
+      { "number": 9, "text": "(Intellectual Property) Any reproduction, even partial, without prior written authorisation is prohibited and engages the liability of the person responsible." }
+    ]
+  },
+  {
+    "id": "terms-of-use",
+    "slug": "terms-of-use",
+    "name": "Terms of Use",
+    "status": "pending-approval",
+    "lastUpdated": "[DATE]",
+    "appendix": "A",
+    "clauses": [
+      { "number": 17, "text": "These Terms define the conditions of access to and use of the site, which comprises an institutional showcase, an integrated management system and a group portal." },
+      { "number": 18, "text": "Access to the site is free and unrestricted. Access to the Client Area and the A2 Dashboard is reserved for users identified by a personal and confidential username and password, which they are responsible for safeguarding." },
+      { "number": 19, "text": "Services offered: Management Consulting, Financial Engineering, Legal Engineering, Offers and Packages, Diaspora Offer, Coaching, Training, Diagnostic Request, Client Area, Group Portal and Join Us." },
+      { "number": 20, "text": "The user undertakes to provide truthful and accurate information, not to impersonate a third party, not to attempt to gain fraudulent access to the A2 system, and not to distribute any unlawful content through the forms." },
+      { "number": 21, "text": "A request made through the site does not constitute a commitment. A DEV Quote only becomes contractual after written approval. A FAC Invoice is only issued after approval of the corresponding Quote." },
+      { "number": 22, "text": "Every payment is recorded by a single PCR Cash Receipt Voucher, without duplicates." },
+      { "number": 23, "text": "Accepted payment methods: WAVE, ORANGE MONEY, YAS MONEY, BANK CARD, BANK TRANSFER, CHEQUE." },
+      { "number": 24, "text": "The company, through its Executive Officer, reserves the right to amend these Terms at any time. The version in force is the one published on the day of consultation." },
+      { "number": 25, "text": "The site is governed by Senegalese law and the OHADA Uniform Acts. In the event of a dispute, the courts of Dakar have exclusive jurisdiction." }
+    ]
+  },
+  {
+    "id": "privacy-policy",
+    "slug": "privacy-policy",
+    "name": "Privacy Policy",
+    "status": "pending-approval",
+    "lastUpdated": "[DATE]",
+    "appendix": "A",
+    "clauses": [
+      { "number": 26, "text": "The data controller is the company, represented by its above-named executive officer, who can be contacted at [E-mail address]." },
+      { "number": 27, "text": "The following are collected through the Contact, Diagnostic Request, Join Us and Become a Partner forms: last name, first name, telephone, e-mail, desired subsidiary, position or field, message, CV." },
+      { "number": 28, "text": "The following are also collected during browsing: IP address, browser type, pages viewed, via cookies." },
+      { "number": 29, "text": "This data is used exclusively to respond to requests, prepare DEV, FAC, PCR, PCD and Expense Claims, process applications and improve the site. No data is transferred to third parties." },
+      { "number": 30, "text": "Processing is based on the express consent given when the form is submitted and on the performance of pre-contractual measures." },
+      { "number": 31, "text": "Retention periods: contact requests 3 years, unsuccessful applications 2 years, accounting documents 10 years, in accordance with OHADA obligations." },
+      { "number": 32, "text": "In accordance with Law No. 2008-12 of 25 January 2008 and the recommendations of Senegal's CDP (Personal Data Commission), everyone has a right of access, rectification, objection and erasure, to be exercised at [E-mail address], with a copy of an identity document." },
+      { "number": 33, "text": "Data is hosted by [Hosting provider], with secure access, encrypted passwords and regular backups. In the event of a security breach, the CDP and the persons concerned will be informed in accordance with the texts in force." }
+    ]
+  },
+  {
+    "id": "cookie-policy",
+    "slug": "cookie-policy",
+    "name": "Cookie Policy",
+    "status": "pending-approval",
+    "lastUpdated": "[DATE]",
+    "appendix": "A",
+    "clauses": [
+      { "number": 34, "text": "The site uses essential technical cookies and anonymous audience measurement cookies, which the user can refuse through their browser settings." }
+    ]
+  },
+  {
+    "id": "environmental-policy",
+    "slug": "environmental-policy",
+    "name": "Environmental and Ecological Policy of GROUPE ATTIC and ATTIC SAS",
+    "status": "pending-approval",
+    "lastUpdated": "[DATE]",
+    "appendix": "B",
+    "clauses": [
+      { "number": 1, "text": "GROUPE ATTIC and the company ATTIC SAS, a consulting firm in Management, Financial Engineering and Legal Engineering, undertake to carry out their activities with respect for the environment, public health and future generations, in accordance with the Environment Code of Senegal, Law No. 2001-01 of 15 January 2001, and the implementing texts in force." },
+      { "number": 2, "text": "This commitment applies to GROUPE ATTIC, ATTIC SAS, its subsidiaries, employees, partners and service providers, within the limits of their work on behalf of the Group." },
+      { "number": 3, "text": "The Group places the preservation of the African granary at the heart of its vision: protecting what nourishes, what builds and what is passed on." },
+      { "number": 4, "text": "Paperless working: The Group gives priority to digital tools. DEV Quotes, FAC Invoices, PCR Cash Receipt Vouchers, PCD Cash Disbursement Vouchers and NDF Expense Claims are prepared, sent and archived electronically. Paper printing takes place only when required by law or by the client." },
+      { "number": 5, "text": "No unnecessary paper: No internal document is printed unless necessary. Meetings, training and coaching are organised primarily by videoconference or in digital format." },
+      { "number": 6, "text": "Digital sobriety: The site [SITE_URL] is designed mobile-first, with lightweight pages, optimised performance and hosting with controlled consumption, in order to limit the energy footprint of browsing." },
+      { "number": 7, "text": "Waste management: The Group ensures the sorting, reduction and responsible disposal of its waste, and gives priority to reuse and recycling. No hazardous waste is released into the environment." },
+      { "number": 8, "text": "Energy and water: The Group undertakes to use energy and water rationally in its premises and operations, and to give priority, where possible, to low-consumption equipment and renewable energy." },
+      { "number": 9, "text": "Travel: The Group gives priority to shared travel, public transport and remote work, in order to limit emissions from business travel." },
+      { "number": 10, "text": "Responsible purchasing: The Group gives priority to suppliers and partners who respect the environment, health standards and social rules, and who undertake to limit their own ecological footprint." },
+      { "number": 11, "text": "Subsidiaries: Each subsidiary of the Group applies this policy in its own activity. ATTIC SAS ELECTRONICS & COMMUNICATION gives priority to repairing, refurbishing and recycling equipment. ATTIC SAS LOGISTICS & DELIVERY gives priority to optimising rounds and reducing empty runs. ATTIC SAS CLEANING uses products that respect the environment and health, whenever possible. ATTIC SAS SPORTS ASSETS incorporates respect for training spaces, equipment and sites." },
+      { "number": 12, "text": "Client advice: In its Management Consulting, Financial Engineering and Legal Engineering assignments, the firm incorporates, where the assignment allows, the environmental dimension, risk prevention, regulatory compliance and the sustainability of decisions." },
+      { "number": 13, "text": "Awareness and training: The Group raises awareness among its employees and, through its training, its clients, of good environmental practices, digital sobriety and responsible resource management." },
+      { "number": 14, "text": "Continuous improvement: This policy is reviewed periodically by the Founder, President and Chief Executive Officer. Any change is published on the Legal page, with its update date." },
+      { "number": 15, "text": "This policy does not constitute a contractual commitment to achieve results. It reflects the Group's will to carry out its activities responsibly, in compliance with the laws and regulations in force in Senegal and in the OHADA area." }
+    ]
+  }
+]

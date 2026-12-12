@@ -1,0 +1,30 @@
+[
+  {
+    "id": "electronics-communication",
+    "slug": "electronics-communication",
+    "name": "ATTIC SAS ELECTRONICS & COMMUNICATION",
+    "environmentalCommitment": "ATTIC SAS ELECTRONICS & COMMUNICATION gives priority to repairing, refurbishing and recycling equipment.",
+    "active": false
+  },
+  {
+    "id": "logistics-delivery",
+    "slug": "logistics-delivery",
+    "name": "ATTIC SAS LOGISTICS & DELIVERY",
+    "environmentalCommitment": "ATTIC SAS LOGISTICS & DELIVERY gives priority to optimising rounds and reducing empty runs.",
+    "active": false
+  },
+  {
+    "id": "cleaning",
+    "slug": "cleaning",
+    "name": "ATTIC SAS CLEANING",
+    "environmentalCommitment": "ATTIC SAS CLEANING uses products that respect the environment and health, whenever possible.",
+    "active": false
+  },
+  {
+    "id": "sports-assets",
+    "slug": "sports-assets",
+    "name": "ATTIC SAS SPORTS ASSETS",
+    "environmentalCommitment": "ATTIC SAS SPORTS ASSETS incorporates respect for training spaces, equipment and sites.",
+    "active": false
+  }
+]
