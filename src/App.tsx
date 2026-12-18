@@ -123,7 +123,7 @@ const services = [
     summary: 'Donner aux dirigeants des repères solides pour piloter leur organisation.',
     description: 'Nous aidons les équipes dirigeantes à clarifier leurs priorités, structurer leur organisation et faire évoluer leurs pratiques de pilotage.',
     deliverables: ['Diagnostic organisationnel et opérationnel', 'Objectifs et indicateurs de pilotage', 'Plan d’action priorisé'],
-    image: '/images/team-collaboration.webp',
+    image: '/images/client-advisory.png',
     imageAlt: 'Équipe travaillant ensemble autour d’un projet — image d’illustration',
     audiences: ['Dirigeants qui souhaitent clarifier les priorités', 'Organisations qui font évoluer leur fonctionnement', 'Équipes qui veulent améliorer leur suivi des résultats'],
     workAreas: ['Clarifier la stratégie et les objectifs', 'Cartographier les activités et responsabilités', 'Analyser les pratiques de gestion et de pilotage', 'Définir des indicateurs de suivi et des plans d’action'],
@@ -135,7 +135,7 @@ const services = [
     summary: 'Éclairer les choix financiers et organiser les projets de développement.',
     description: 'Nous accompagnons la préparation et l’analyse de projets afin d’en rendre les hypothèses, les besoins et les options de financement plus lisibles.',
     deliverables: ['Modélisation et analyse d’hypothèses', 'Étude de besoins de financement', 'Préparation de dossiers de décision'],
-    image: '/images/financial-planning.webp',
+    image: '/images/financial-analysis.png',
     imageAlt: 'Professionnels examinant des documents de planification — image d’illustration',
     audiences: ['Entrepreneurs préparant une décision d’investissement', 'Organisations qui souhaitent mieux prévoir leur trésorerie', 'Porteurs de projet qui structurent un dossier de financement'],
     workAreas: ['Analyser les hypothèses, coûts et besoins de trésorerie', 'Construire des scénarios prévisionnels', 'Évaluer les sensibilités et principaux risques', 'Organiser les informations nécessaires aux échanges avec des financeurs'],
@@ -147,7 +147,7 @@ const services = [
     summary: 'Structurer les projets et leurs documents dans leur environnement réglementaire.',
     description: 'Nous apportons un appui à la structuration réglementaire des projets et à la compréhension des enjeux liés à leur mise en œuvre, en tenant compte du cadre applicable.',
     deliverables: ['Cartographie des enjeux et parties prenantes', 'Appui à la structuration des projets', 'Coordination avec les conseils habilités'],
-    image: '/images/strategy-workshop.webp',
+    image: '/images/document-contract.png',
     imageAlt: 'Équipe préparant un plan de travail — image d’illustration',
     audiences: ['Organisations qui préparent une évolution ou un partenariat', 'Porteurs de projets confrontés à plusieurs exigences', 'Dirigeants qui souhaitent clarifier les rôles et les documents à prévoir'],
     workAreas: ['Identifier les enjeux réglementaires liés au projet', 'Clarifier les parties prenantes et responsabilités', 'Préparer les questions et documents utiles à la décision', 'Coordonner les échanges avec un professionnel du droit habilité'],
@@ -412,15 +412,17 @@ function Home() {
             <h1>Faire grandir les projets.<br /><span>Éclairer les décisions.</span></h1>
             <div className="hero-actions"><ContactLink>Parlons de votre projet</ContactLink><Link className="button ghost" to="/expertise">Explorer nos expertises</Link></div>
           </div>
-          <div className="hero-emblem"><img src={emblem} alt="Emblème ATTIC : un grenier africain sur pilotis" /><div className="hero-emblem-ring" /></div>
+          <div className="hero-visual">
+            <img className="hero-granary-image" src={emblem} alt="Emblème ATTIC : grenier africain sur pilotis" />
+          </div>
         </div>
       </section>
 
       <section className="section photo-feature-section">
         <div className="container photo-feature">
           <figure className="photo-frame">
-            <img src="/images/team-collaboration.webp" alt="Professionnels réunis autour d’un projet — photo d’illustration" />
-            <figcaption>Photo d’illustration · Unsplash</figcaption>
+            <img src="/images/financial-analysis.png" alt="Analyse financière et étude des indicateurs de gestion" />
+            <figcaption>Conseil, analyse et prise de décision</figcaption>
           </figure>
           <div>
             <p className="eyebrow">Une approche transversale</p>
@@ -440,7 +442,7 @@ function Home() {
             <p>ATTIC SAS met ces expertises en dialogue pour vous aider à mieux comprendre votre situation, explorer vos options et définir une démarche adaptée à vos objectifs.</p>
             <Link className="text-link" to="/about">Découvrir le Groupe <ChevronRight /></Link>
           </div>
-          <div className="quote-card"><span>Notre raison d’être</span><blockquote>Un vivier de compétences et de stratégies.</blockquote></div>
+          <figure className="two-col-image"><img src="/images/team-values.png" alt="Équipe engagée autour d'une vision commune" /></figure>
         </div>
       </section>
 
@@ -537,13 +539,36 @@ function About() {
   const founderMessage = founderMessages[founderLanguage]
   return (
     <PageShell eyebrow="Le Groupe" title="Des compétences au service des projets qui comptent." intro="ATTIC SAS associe conseil en gestion, ingénierie financière et réglementaire au sein d’une approche transversale.">
-      <section className="section"><div className="container split"><div><p className="eyebrow">Notre vision</p><h2>Préserver les ressources. Structurer l’action. Préparer l’avenir.</h2><p>Le grenier africain qui inspire notre emblème évoque la préservation des ressources et la transmission des savoirs. Cette image guide notre manière d’aborder les projets : comprendre ce qui existe, identifier ce qui peut être renforcé et bâtir des choix durables.</p><p>Nous intervenons en appui des décideurs, des entreprises et des porteurs de projets, dans le respect du cadre et du périmètre définis ensemble.</p></div><div className="granary-card"><img src={emblem} alt="Emblème du grenier africain sur pilotis" /><h3>Un symbole de préservation et de transmission</h3><p>Un repère visuel pour une ambition tournée vers la structuration et la continuité.</p></div></div></section>
+      <section className="about-hero">
+        <img src="/images/client-advisory.png" alt="Conseil stratégique auprès d'un décideur" />
+        <div className="about-hero-overlay">
+          <p className="eyebrow">À propos d’ATTIC</p>
+          <h2>Structurer les décisions.<br />Faire grandir les projets.</h2>
+        </div>
+      </section>
+      <section className="section"><div className="container split"><div><p className="eyebrow">Notre identité</p><h2>Un partenaire engagé dans la durée.</h2><p className="lead">Le Groupe ATTIC réunit des compétences de gestion, de finance et de structuration autour d’une conviction commune : les organisations progressent lorsqu’elles comprennent leurs enjeux, maîtrisent leurs risques et choisissent leurs prochaines étapes avec méthode.</p><p>Notre accompagnement est conçu pour rester lisible, reproductible et adapté au contexte de chaque entreprise, institution ou porteur de projet.</p></div><div className="granary-card"><img src={emblem} alt="Emblème du grenier africain sur pilotis" /><h3>Un symbole de préservation et de transmission</h3><p>Comprendre ce qui existe, renforcer ce qui compte et préparer les décisions de demain.</p></div></div></section>
+      <section className="section pale">
+        <div className="container about-story">
+          <figure><img src="/images/team-work.png" alt="Équipe ATTIC travaillant sur un dossier en commun" /></figure>
+          <div>
+            <p className="eyebrow">Notre histoire et notre parcours</p>
+            <h2>Une vision née de la complexité des décisions.</h2>
+            <p>ATTIC s’est construit autour du besoin de donner aux décideurs une lecture plus claire de situations souvent techniques, transversales et sensibles.</p>
+            <p>Dans les domaines de la gestion, de la finance et de la structuration réglementaire, nous rapprochons les informations utiles, les responsabilités et les options afin de rendre l’action plus maîtrisable.</p>
+          </div>
+        </div>
+      </section>
+      <section className="section">
+        <div className="container mission-vision-grid">
+          <article><img src="/images/strategic-pawn.png" alt="Symbolique de l'anticipation et du choix stratégique" /><div><p className="eyebrow">Notre mission</p><h2>Transformer la compréhension en décisions utiles.</h2><p>Éclairer les dirigeants, les institutions et les porteurs de projets, identifier les risques et structurer des actions simples, réalistes et orientées vers des résultats probants.</p></div></article>
+          <article><img src="/images/precision-target.png" alt="Objectif précis et suivi des résultats" /><div><p className="eyebrow">Notre vision</p><h2>Préserver les ressources. Structurer l’action. Préparer l’avenir.</h2><p>Contribuer à des organisations plus durables, plus gouvernables et plus capables de transmettre leurs savoirs à travers les générations.</p></div></article>
+        </div>
+      </section>
       <section className="section founder-section">
         <div className="container founder-layout">
           <aside className="founder-profile">
             <img src="/images/founder-portrait.png" alt="Fondateur, Président et Directeur Général du Groupe ATTIC" />
             <div className="founder-caption">
-              <p className="eyebrow">Le Fondateur</p>
               <h2>{founderMessage.role}</h2>
             </div>
           </aside>
@@ -569,8 +594,38 @@ function About() {
           </div>
         </div>
       </section>
-      <section className="section pale"><div className="container"><div className="section-heading"><p className="eyebrow">Nos repères</p><h2>Une façon de travailler fondée sur la confiance.</h2></div><div className="card-grid three">{values.map(([title, text], i) => <article className="simple-card" key={title}><div className="subsidiary-mark">{String(i + 1).padStart(2, '0')}</div><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
-      <section className="section"><div className="container two-col"><div><p className="eyebrow">Environnement</p><h2>Une politique pour GROUPE ATTIC et ATTIC SAS.</h2><p>The Group places the preservation of the African granary at the heart of its vision: protecting what nourishes, what builds and what is passed on.</p><Link className="text-link" to="/legal#environmental-policy">Lire la politique environnementale et écologique <ChevronRight size={16} /></Link></div><div className="simple-card"><img src={emblem} alt="Emblème du grenier africain sur pilotis" width="72" height="72" /></div></div></section>
+      <section className="section pale">
+        <div className="container">
+          <div className="section-heading"><p className="eyebrow">Nos valeurs fondamentales</p><h2>Une façon de travailler fondée sur la confiance.</h2></div>
+          <div className="card-grid three values-grid">
+            {values.map(([title, text], i) => (
+              <article className="simple-card value-card" key={title}>
+                <div className="value-icon">{String(i + 1).padStart(2, '0')}</div>
+                <h3>{title}</h3>
+                <p>{text}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+      <section className="section why-attic">
+        <div className="container">
+          <div className="section-heading row"><div><p className="eyebrow">Pourquoi choisir ATTIC</p><h2>Un accompagnement exigeant, lisible et adapté.</h2></div></div>
+          <div className="why-grid">
+            <article><img src="/images/partnership-hands.png" alt="Engagement et alliance durable" /><div><span>01</span><h3>Engagé à vos côtés</h3><p>Une écoute attentive du projet, du contexte et des contraintes réelles.</p></div></article>
+            <article><img src="/images/executive-detail.png" alt="Exigence dans les détails" /><div><span>02</span><h3>Exigeant sur la méthode</h3><p>Des analyses structurées, des hypothèses explicites et des livrables convenus.</p></div></article>
+            <article><img src="/images/time-management.png" alt="Organisation dans le temps" /><div><span>03</span><h3>Orienté vers l’action</h3><p>Des options compréhensibles et des prochaines étapes réalistes.</p></div></article>
+            <article><img src="/images/client-handshake.png" alt="Relation de confiance professionnelle" /><div><span>04</span><h3>Digne de confiance</h3><p>Une relation professionnelle fondée sur la clarté, la responsabilité et la confidentialité.</p></div></article>
+          </div>
+        </div>
+      </section>
+      <section className="section environment-section">
+        <div className="container two-col">
+          <div><p className="eyebrow">Environnement</p><h2>Une politique pour GROUPE ATTIC et ATTIC SAS.</h2><p>Le Groupe place la préservation du grenier africain au cœur de sa vision : protéger ce qui nourrit, ce qui construit et ce qui se transmet.</p><Link className="text-link" to="/legal#environmental-policy">Lire la politique environnementale et écologique <ChevronRight size={16} /></Link></div>
+          <figure className="environment-image"><img src="/images/team-values.png" alt="Préservation, transmission et coopération" /></figure>
+        </div>
+      </section>
+      <section className="about-cta"><div className="container"><div><p className="eyebrow">Construisons la suite</p><h2>Votre projet mérite une lecture claire et exigeante.</h2></div><ContactLink>Échanger avec notre équipe</ContactLink></div></section>
     </PageShell>
   )
 }
@@ -619,7 +674,7 @@ function Expertise() {
       <>
         <section className="expertise-menu"><div className="container">{services.map(item => <a key={item.id} href={`#${item.id}`}>{item.title}</a>)}{programmes.map(item => <Link key={item.id} to={`/expertise/${item.id}`}>{item.title}</Link>)}</div></section>
         <section className="section"><div className="container expertise-list">{services.map((item, i) => <article id={item.id} key={item.id}><span>0{i + 1}</span><div><h2>{item.title}</h2><p>{item.description}</p><h3>Selon votre besoin, nous pouvons notamment travailler sur :</h3><ul>{item.deliverables.map(text => <li key={text}>{text}</li>)}</ul><Link className="button outline" to={`/expertise/${item.id}`}>Découvrir cette expertise</Link></div></article>)}</div></section>
-        <section className="section pale"><div className="container"><div className="section-heading"><p className="eyebrow">Programmes complémentaires</p><h2>Apprendre et avancer avec les bonnes ressources.</h2></div><div className="card-grid three">{programmes.map((item, i) => <article className="simple-card" key={item.id}><span className="offer-number">0{i + 1}</span><h3>{item.title}</h3><p>{item.summary}</p><Link className="text-link" to={`/expertise/${item.id}`}>Découvrir <ChevronRight /></Link></article>)}</div></div></section>
+        <section className="section pale"><div className="container"><div className="section-heading"><p className="eyebrow">Programmes complémentaires</p><h2>Apprendre et avancer avec les bonnes ressources.</h2></div><div className="card-grid three programmes-grid">{programmes.map((item, i) => <article className="simple-card programme-card" key={item.id}><img src="/images/training-session.png" alt={item.id === 'training' ? 'Session de formation professionnelle' : 'Séance de coaching avec une équipe'} /><div className="programme-card-content"><span className="offer-number">0{i + 1}</span><h3>{item.title}</h3><p>{item.summary}</p><Link className="text-link" to={`/expertise/${item.id}`}>Découvrir <ChevronRight /></Link></div></article>)}</div></div></section>
       </>}
   </PageShell>
 }
@@ -679,7 +734,7 @@ function Offers() {
       ['Accompagnement dans la durée', 'Soutenir la mise en œuvre, les arbitrages et le suivi des prochaines étapes.'],
     ].map(([title, text], i) => <article className="offer-card" key={title}><span className="offer-number">0{i + 1}</span><h2>{title}</h2><p>{text}</p><strong>Proposition sur mesure</strong><Link className="button outline" to="/contact">Échanger sur votre projet</Link></article>)}</div></div></section>
     {publishedPackages.length > 0 && <section className="section"><div className="container"><div className="section-heading"><p className="eyebrow">Nos forfaits</p><h2>Des accompagnements structurés.</h2></div><div className="offers-grid">{publishedPackages.map(item => <article className="offer-card" key={item.id} style={{ borderTopColor: item.colour }}><h2>{item.name}</h2><p>{item.tagline}</p><strong>{item.targetClient}</strong><Link className="button outline" to={`/offers/${item.slug}`}>Découvrir <ArrowRight size={16} /></Link></article>)}</div></div></section>}
-    <section className="section pale"><div className="container offer-extra"><article><p className="eyebrow">Diaspora</p><h2>Préparer un projet d’investissement avec méthode.</h2><p>Nous pouvons aider à clarifier les objectifs, organiser les premières analyses et identifier les questions à traiter avant de décider. Les services et le périmètre sont définis au cas par cas.</p><Link className="text-link" to="/offers/diaspora">En savoir plus <ChevronRight /></Link></article><article><p className="eyebrow">Développement des compétences</p><h2>Coaching & formation</h2><p>Des formats ciblés, construits à partir des besoins des dirigeants et des équipes.</p><div><Link to="/expertise/coaching">Coaching</Link><Link to="/expertise/training">Formation</Link></div></article></div></section>
+    <section className="section pale"><div className="container offer-extra"><article><img className="offer-feature-image" src="/images/project-discussion.png" alt="Echange professionnel autour d'un projet" /><p className="eyebrow">Diaspora</p><h2>Préparer un projet d’investissement avec méthode.</h2><p>Nous pouvons aider à clarifier les objectifs, organiser les premières analyses et identifier les questions à traiter avant de décider. Les services et le périmètre sont définis au cas par cas.</p><Link className="text-link" to="/offers/diaspora">En savoir plus <ChevronRight /></Link></article><article><img className="offer-feature-image" src="/images/training-session.png" alt="Formation professionnelle avec une équipe" /><p className="eyebrow">Développement des compétences</p><h2>Coaching & formation</h2><p>Des formats ciblés, construits à partir des besoins des dirigeants et des équipes.</p><div><Link to="/expertise/coaching">Coaching</Link><Link to="/expertise/training">Formation</Link></div></article></div></section>
     <section className="section"><div className="container"><p className="eyebrow">Comment ça fonctionne</p><h2>Un processus simple et transparent.</h2><div className="process"><span>Échange initial</span><ChevronRight /><span>Analyse du besoin</span><ChevronRight /><span>Proposition écrite</span><ChevronRight /><span>Accord avant mission</span></div><div className="rules"><p>Une demande d’information n’engage ni le client ni ATTIC SAS. Toute prestation fait l’objet d’un périmètre, de conditions et d’honoraires validés par écrit avant son démarrage.</p></div></div></section>
     <section className="section"><div className="container"><OfferFinder /></div></section>
   </PageShell>
@@ -777,7 +832,7 @@ function Contact() {
     setSubmitted(true)
   }
   return <PageShell eyebrow="Contact" title="Parlons de votre projet." intro="Décrivez-nous votre besoin pour préparer un premier échange.">
-    <section className="section"><div className="container contact-layout"><div className="contact-details"><p className="eyebrow">Un échange de cadrage</p><h2>Commençons par comprendre votre besoin.</h2><p>Le formulaire ci-contre est une maquette d’interface et n’envoie pas encore les informations. Les coordonnées officielles seront publiées dès leur confirmation.</p><div className="placeholder-note">Pour le moment, aucune adresse e-mail ni aucun numéro de téléphone n’est configuré sur ce site.</div></div>
+    <section className="section"><div className="container contact-layout"><div className="contact-details"><img className="contact-feature-image" src="/images/project-discussion.png" alt="Professionnel attentif à la préparation d'un projet" /><p className="eyebrow">Un échange de cadrage</p><h2>Commençons par comprendre votre besoin.</h2><p>Le formulaire ci-contre est une maquette d’interface et n’envoie pas encore les informations. Les coordonnées officielles seront publiées dès leur confirmation.</p><div className="placeholder-note">Pour le moment, aucune adresse e-mail ni aucun numéro de téléphone n’est configuré sur ce site.</div></div>
       {submitted ? <div className="success" role="status"><h2>Formulaire de démonstration</h2><p>Votre navigateur n’a transmis aucune information. Le formulaire doit être relié à un canal de contact officiel avant sa mise en production.</p><button className="button outline" type="button" onClick={() => setSubmitted(false)}>Modifier le formulaire</button></div> :
         <form className="form" onSubmit={handleSubmit}><div className="form-grid">
           <label>Prénom *<input required name="firstName" autoComplete="given-name" /></label><label>Nom *<input required name="lastName" autoComplete="family-name" /></label>
