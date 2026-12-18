@@ -475,9 +475,100 @@ function About() {
     ['Exigence', 'Travailler avec méthode, attention et respect des objectifs convenus.'],
     ['Transmission', 'Faire grandir les compétences et l’autonomie des organisations accompagnées.'],
   ]
+  const [founderLanguage, setFounderLanguage] = useState<'fr' | 'en' | 'es' | 'pt'>('fr')
+  const founderMessages = {
+    fr: {
+      title: 'Le Mot du Fondateur',
+      role: 'Fondateur, Président et Directeur Général du Groupe ATTIC',
+      paragraphs: [
+        'Le GROUPE ATTIC, vivier de compétences et de stratégies, c’est avant tout une conviction, un état d’esprit et une vision.',
+        'Pour le Groupe ATTIC, toute Organisation, quelle que soit sa taille, qui prospère, fût-ce d’une infime décimale de progrès, est celle qui n’hésite point à aménager, orienter les règles en prenant en compte les erreurs, les manquements, ainsi que les réalités sociales, économiques et financières intrinsèques et extrinsèques et ce, publiquement.',
+        'Chez ATTIC, le projet que le partenaire porte, à notre écoute, c’est la volonté de préparer un avenir meilleur, de rendre prévisibles et maîtrisables les risques.',
+        'Cette règle d’or est le leitmotiv de toutes nos interventions.',
+        'Pour répondre à cette ambition, nous développons une approche orientée résultats.',
+        'La valeur créée se doit d’être probante, d’impacter positivement l’existence de toutes les catégories d’âge et de personnes, instituant un climat de stabilité, de durabilité, d’optimisme économique, écologique et générationnel, limitant ainsi l’incertitude existentielle tout en préservant la dignité de l’individu, l’intégrité de la structure qui se doit d’être intemporellement transmissible et gouvernable.',
+        'Chez ATTIC, nous mettons tout en œuvre pour offrir aux entreprises, aux institutions et aux porteurs de projets un accompagnement rigoureux, simple, reproductible et innovant, loin des modèles classiques et inadaptés à leurs attentes.',
+        'Choisir ATTIC, c’est s’assurer les services d’un allié engagé, exigeant et digne de confiance, pour faire grandir vos projets et éclairer vos décisions.',
+      ],
+    },
+    en: {
+      title: 'The Founder’s Word',
+      role: 'Founder, Chairman and Chief Executive Officer of the ATTIC Group',
+      paragraphs: [
+        'The ATTIC GROUP, a pool of skills and strategies, is first and foremost a conviction, a state of mind and a vision.',
+        'For the ATTIC Group, any Organization, whatever its size, that prospers, even by an infinitesimal decimal of progress, is one that does not hesitate to adapt and steer the rules, taking into account errors, shortcomings, as well as intrinsic and extrinsic social, economic and financial realities, and to do so publicly.',
+        'At ATTIC, the project carried by the partner, to which we lend an attentive ear, embodies the will to prepare a better future, and to render risks predictable and manageable.',
+        'This golden rule is the leitmotif of all our interventions.',
+        'To meet this ambition, we develop a results-oriented approach.',
+        'The value created must be probative, positively impacting the existence of all age groups and categories of people, establishing a climate of stability, sustainability, and economic, ecological and generational optimism, thus limiting existential uncertainty while preserving the dignity of the individual, and the integrity of the structure, which must be timelessly transmissible and governable.',
+        'At ATTIC, we do everything in our power to offer companies, institutions and project leaders rigorous, simple, reproducible and innovative support, far removed from conventional models unsuited to their expectations.',
+        'To choose ATTIC is to secure the services of a committed, demanding and trustworthy ally, to grow your projects and enlighten your decisions.',
+      ],
+    },
+    es: {
+      title: 'La Palabra del Fundador',
+      role: 'Fundador, Presidente y Director General del Grupo ATTIC',
+      paragraphs: [
+        'El GRUPO ATTIC, vivero de competencias y de estrategias, es ante todo una convicción, un estado de espíritu y una visión.',
+        'Para el Grupo ATTIC, toda Organización, cualquiera que sea su tamaño, que prospera, aunque sea por una ínfima décima de progreso, es aquella que no duda en adaptar, orientar las reglas tomando en cuenta los errores, las omisiones, así como las realidades sociales, económicas y financieras intrínsecas y extrínsecas, y ello, públicamente.',
+        'En ATTIC, el proyecto que el socio lleva, a nuestra escucha, es la voluntad de preparar un futuro mejor, de hacer previsibles y dominables los riesgos.',
+        'Esta regla de oro es el leitmotiv de todas nuestras intervenciones.',
+        'Para responder a esta ambición, desarrollamos un enfoque orientado a resultados.',
+        'El valor creado debe ser probatorio, impactar positivamente la existencia de todas las categorías de edad y de personas, instituyendo un clima de estabilidad, de durabilidad, de optimismo económico, ecológico y generacional, limitando así la incertidumbre existencial, al tiempo que se preserva la dignidad del individuo, la integridad de la estructura que debe ser intemporalmente transmisible y gobernable.',
+        'En ATTIC, ponemos todo en obra para ofrecer a las empresas, a las instituciones y a los portadores de proyectos un acompañamiento riguroso, sencillo, reproducible e innovador, lejos de los modelos clásicos e inadaptados a sus expectativas.',
+        'Elegir ATTIC es asegurarse los servicios de un aliado comprometido, exigente y digno de confianza, para hacer crecer sus proyectos e iluminar sus decisiones.',
+      ],
+    },
+    pt: {
+      title: 'A Palavra do Fundador',
+      role: 'Fundador, Presidente e Diretor-Geral do Grupo ATTIC',
+      paragraphs: [
+        'O GRUPO ATTIC, viveiro de competências e de estratégias, é antes de tudo uma convicção, um estado de espírito e uma visão.',
+        'Para o Grupo ATTIC, toda Organização, qualquer que seja a sua dimensão, que prospera, ainda que por um ínfimo decimal de progresso, é aquela que não hesita em adaptar, orientar as regras levando em conta os erros, as falhas, bem como as realidades sociais, económicas e financeiras intrínsecas e extrínsecas, e isso, publicamente.',
+        'Na ATTIC, o projeto que o parceiro porta, à nossa escuta, é a vontade de preparar um futuro melhor, de tornar previsíveis e domináveis os riscos.',
+        'Esta regra de ouro é o leitmotiv de todas as nossas intervenções.',
+        'Para responder a esta ambição, desenvolvemos uma abordagem orientada para resultados.',
+        'O valor criado deve ser probatório, impactar positivamente a existência de todas as faixas etárias e categorias de pessoas, instituindo um clima de estabilidade, de durabilidade, de otimismo económico, ecológico e geracional, limitando assim a incerteza existencial, ao mesmo tempo que se preserva a dignidade do indivíduo, a integridade da estrutura que deve ser intemporalmente transmissível e governável.',
+        'Na ATTIC, empregamos todos os meios para oferecer às empresas, às instituições e aos portadores de projetos um acompanhamento rigoroso, simples, reprodutível e inovador, longe dos modelos clássicos e inadaptados às suas expectativas.',
+        'Escolher a ATTIC é assegurar-se dos serviços de um aliado empenhado, exigente e digno de confiança, para fazer crescer os seus projetos e esclarecer as suas decisões.',
+      ],
+    },
+  }
+  const founderMessage = founderMessages[founderLanguage]
   return (
     <PageShell eyebrow="Le Groupe" title="Des compétences au service des projets qui comptent." intro="ATTIC SAS associe conseil en gestion, ingénierie financière et réglementaire au sein d’une approche transversale.">
       <section className="section"><div className="container split"><div><p className="eyebrow">Notre vision</p><h2>Préserver les ressources. Structurer l’action. Préparer l’avenir.</h2><p>Le grenier africain qui inspire notre emblème évoque la préservation des ressources et la transmission des savoirs. Cette image guide notre manière d’aborder les projets : comprendre ce qui existe, identifier ce qui peut être renforcé et bâtir des choix durables.</p><p>Nous intervenons en appui des décideurs, des entreprises et des porteurs de projets, dans le respect du cadre et du périmètre définis ensemble.</p></div><div className="granary-card"><img src={emblem} alt="Emblème du grenier africain sur pilotis" /><h3>Un symbole de préservation et de transmission</h3><p>Un repère visuel pour une ambition tournée vers la structuration et la continuité.</p></div></div></section>
+      <section className="section founder-section">
+        <div className="container founder-layout">
+          <aside className="founder-profile">
+            <img src="/images/founder-portrait.png" alt="Fondateur, Président et Directeur Général du Groupe ATTIC" />
+            <div className="founder-caption">
+              <p className="eyebrow">Le Fondateur</p>
+              <h2>{founderMessage.role}</h2>
+            </div>
+          </aside>
+          <div className="founder-message">
+            <div className="founder-language-tabs" role="tablist" aria-label="Langue du message du fondateur">
+              {(['fr', 'en', 'es', 'pt'] as const).map(language => (
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={founderLanguage === language}
+                  key={language}
+                  onClick={() => setFounderLanguage(language)}
+                >
+                  {language.toUpperCase()}
+                </button>
+              ))}
+            </div>
+            <p className="eyebrow">Message personnel</p>
+            <h2>{founderMessage.title}</h2>
+            <div className="founder-prose">
+              {founderMessage.paragraphs.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
+            </div>
+          </div>
+        </div>
+      </section>
       <section className="section pale"><div className="container"><div className="section-heading"><p className="eyebrow">Nos repères</p><h2>Une façon de travailler fondée sur la confiance.</h2></div><div className="card-grid three">{values.map(([title, text], i) => <article className="simple-card" key={title}><div className="subsidiary-mark">{String(i + 1).padStart(2, '0')}</div><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
       <section className="section"><div className="container two-col"><div><p className="eyebrow">Environnement</p><h2>Une politique pour GROUPE ATTIC et ATTIC SAS.</h2><p>The Group places the preservation of the African granary at the heart of its vision: protecting what nourishes, what builds and what is passed on.</p><Link className="text-link" to="/legal#environmental-policy">Lire la politique environnementale et écologique <ChevronRight size={16} /></Link></div><div className="simple-card"><img src={emblem} alt="Emblème du grenier africain sur pilotis" width="72" height="72" /></div></div></section>
     </PageShell>
