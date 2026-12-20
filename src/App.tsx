@@ -123,8 +123,8 @@ const services = [
     summary: 'Donner aux dirigeants des repères solides pour piloter leur organisation.',
     description: 'Nous aidons les équipes dirigeantes à clarifier leurs priorités, structurer leur organisation et faire évoluer leurs pratiques de pilotage.',
     deliverables: ['Diagnostic organisationnel et opérationnel', 'Objectifs et indicateurs de pilotage', 'Plan d’action priorisé'],
-    image: '/images/corporate-african-6.jpg',
-    imageAlt: 'Deux professionnels noirs échangeant dans un bureau',
+    image: '/images/client-advisory.png',
+    imageAlt: 'Équipe travaillant ensemble autour d’un projet — image d’illustration',
     audiences: ['Dirigeants qui souhaitent clarifier les priorités', 'Organisations qui font évoluer leur fonctionnement', 'Équipes qui veulent améliorer leur suivi des résultats'],
     workAreas: ['Clarifier la stratégie et les objectifs', 'Cartographier les activités et responsabilités', 'Analyser les pratiques de gestion et de pilotage', 'Définir des indicateurs de suivi et des plans d’action'],
     questions: ['Quel problème prioritaire devons-nous résoudre ?', 'Quelles données décrivent la situation actuelle ?', 'Qui doit participer aux décisions et à leur mise en œuvre ?'],
@@ -135,8 +135,8 @@ const services = [
     summary: 'Éclairer les choix financiers et organiser les projets de développement.',
     description: 'Nous accompagnons la préparation et l’analyse de projets afin d’en rendre les hypothèses, les besoins et les options de financement plus lisibles.',
     deliverables: ['Modélisation et analyse d’hypothèses', 'Étude de besoins de financement', 'Préparation de dossiers de décision'],
-    image: '/images/corporate-african-4.jpg',
-    imageAlt: 'Professionnelle noire travaillant dans un bureau',
+    image: '/images/financial-analysis.png',
+    imageAlt: 'Professionnels examinant des documents de planification — image d’illustration',
     audiences: ['Entrepreneurs préparant une décision d’investissement', 'Organisations qui souhaitent mieux prévoir leur trésorerie', 'Porteurs de projet qui structurent un dossier de financement'],
     workAreas: ['Analyser les hypothèses, coûts et besoins de trésorerie', 'Construire des scénarios prévisionnels', 'Évaluer les sensibilités et principaux risques', 'Organiser les informations nécessaires aux échanges avec des financeurs'],
     questions: ['Les hypothèses sont-elles traçables et réalistes ?', 'Quel est le besoin de financement et à quel moment ?', 'Que se passe-t-il si les revenus, coûts ou délais varient ?'],
@@ -147,8 +147,8 @@ const services = [
     summary: 'Structurer les projets et leurs documents dans leur environnement réglementaire.',
     description: 'Nous apportons un appui à la structuration réglementaire des projets et à la compréhension des enjeux liés à leur mise en œuvre, en tenant compte du cadre applicable.',
     deliverables: ['Cartographie des enjeux et parties prenantes', 'Appui à la structuration des projets', 'Coordination avec les conseils habilités'],
-    image: '/images/corporate-african-2.jpg',
-    imageAlt: 'Équipe professionnelle noire en réunion',
+    image: '/images/document-contract.png',
+    imageAlt: 'Équipe préparant un plan de travail — image d’illustration',
     audiences: ['Organisations qui préparent une évolution ou un partenariat', 'Porteurs de projets confrontés à plusieurs exigences', 'Dirigeants qui souhaitent clarifier les rôles et les documents à prévoir'],
     workAreas: ['Identifier les enjeux réglementaires liés au projet', 'Clarifier les parties prenantes et responsabilités', 'Préparer les questions et documents utiles à la décision', 'Coordonner les échanges avec un professionnel du droit habilité'],
     questions: ['Quelle juridiction et quels textes sont applicables ?', 'Quelles autorisations ou formalités doivent être vérifiées ?', 'Un avis ou une représentation juridique réglementée est-il nécessaire ?'],
@@ -161,14 +161,12 @@ const programmes = [
     title: 'Coaching',
     summary: 'Un espace de travail pour les dirigeants et les équipes qui souhaitent avancer avec davantage de clarté.',
     details: 'Les séances sont définies selon vos objectifs : prise de recul, préparation d’une décision, cohésion d’équipe ou mise en œuvre d’un plan d’action.',
-    image: '/images/corporate-african-4.jpg',
   },
   {
     id: 'training',
     title: 'Formation',
     summary: 'Des formats pratiques pour renforcer les compétences en gestion, finance et environnement OHADA.',
     details: 'Le contenu, le niveau et le format sont cadrés avec votre organisation afin de répondre à un besoin concret de montée en compétences.',
-    image: '/images/diagnostic-management.png',
   },
 ]
 
@@ -209,7 +207,7 @@ const resourceGuides: { slug: string; category: string; title: string; summary: 
     category: 'Gestion',
     title: 'Préparer un diagnostic de gestion',
     summary: 'Définir une question utile, réunir les bonnes informations et transformer le constat en actions.',
-    image: '/images/corporate-african-2.jpg',
+    image: '/images/diagnostic-management.png',
     sections: [
       ['1. Formuler le sujet', 'Décrivez le problème observable plutôt qu’une solution déjà choisie. Précisez depuis quand il existe, les activités concernées et les décisions que vous devrez prendre.'],
       ['2. Comprendre le fonctionnement', 'Une analyse de gestion peut examiner les objectifs, les responsabilités, les circuits de décision, les processus, les ressources et les indicateurs existants. La profondeur de l’analyse dépend du mandat et de l’accès aux informations.'],
@@ -223,7 +221,7 @@ const resourceGuides: { slug: string; category: string; title: string; summary: 
     category: 'Finance',
     title: 'Préparer l’analyse financière d’un projet',
     summary: 'Structurer les hypothèses, les besoins de trésorerie et les scénarios avant une décision.',
-    image: '/images/corporate-african-6.jpg',
+    image: '/images/new-project-notebook.png',
     sections: [
       ['1. Décrire le projet', 'Précisez le produit ou service, les bénéficiaires, le calendrier, les capacités nécessaires, les partenaires et les conditions préalables. Séparez les faits observés des hypothèses à valider.'],
       ['2. Chiffrer les besoins', 'Répertoriez les investissements, les coûts de lancement, les dépenses d’exploitation, les délais de paiement et les éventuels besoins de fonds de roulement. Notez la source et la date de chaque chiffre.'],
@@ -237,7 +235,7 @@ const resourceGuides: { slug: string; category: string; title: string; summary: 
     category: 'Droit des affaires',
     title: 'Comprendre les premiers repères du droit OHADA',
     summary: 'Identifier les règles communes, les questions locales et les sources à vérifier pour un projet.',
-    image: '/images/corporate-black-team-2.jpg',
+    image: '/images/ohada-africa.png',
     sections: [
       ['Une harmonisation du droit des affaires', 'L’OHADA adopte des Actes uniformes applicables dans ses États membres aux matières définies par les textes. Les Actes uniformes et les ressources officielles sont publiés par l’Organisation pour l’Harmonisation en Afrique du Droit des Affaires.'],
       ['Un projet, plusieurs vérifications', 'Le secteur, la forme juridique, le lieu d’établissement, les autorisations, la fiscalité et les règles de procédure peuvent soulever des questions spécifiques. L’harmonisation ne signifie pas que chaque situation se résout sans vérification locale.'],
@@ -253,7 +251,7 @@ const resourceGuides: { slug: string; category: string; title: string; summary: 
     category: 'Méthode',
     title: 'Bien cadrer une mission de conseil',
     summary: 'Savoir quoi demander et quoi vérifier dans une proposition d’accompagnement.',
-    image: '/images/corporate-african-2.jpg',
+    image: '/images/team-collaboration.webp',
     sections: [
       ['Décrire le besoin et le contexte', 'Une demande claire distingue le problème, les effets constatés, les parties concernées et le résultat attendu. Signalez les contraintes de calendrier, les règles de confidentialité et les travaux déjà réalisés.'],
       ['Définir les livrables et les limites', 'Une proposition utile précise ce qui sera remis, ce qui ne l’est pas, les hypothèses de travail, les contributions attendues du client et les conditions de modification du périmètre.'],
@@ -267,7 +265,7 @@ const resourceGuides: { slug: string; category: string; title: string; summary: 
     category: 'Investissement',
     title: 'Préparer un projet d’investissement depuis la diaspora',
     summary: 'Organiser les informations et les vérifications avant de transférer des fonds ou de s’engager.',
-    image: '/images/corporate-black-partnership.jpg',
+    image: '/images/financial-planning.webp',
     sections: [
       ['Préciser le projet et les objectifs', 'Indiquez le pays, le secteur, l’horizon, le niveau d’implication recherché et les résultats attendus. Distinguez l’investissement patrimonial, l’activité opérationnelle et le projet familial.'],
       ['Vérifier le terrain et les partenaires', 'Identifiez les interlocuteurs locaux, leurs rôles, les références vérifiables, les autorisations et les responsabilités. Prévoyez des contrôles indépendants adaptés au risque.'],
@@ -423,7 +421,7 @@ function Home() {
       <section className="section photo-feature-section">
         <div className="container photo-feature">
           <figure className="photo-frame">
-            <img src="/images/corporate-african-4.jpg" alt="Professionnelle noire analysant les indicateurs de gestion" />
+            <img src="/images/financial-analysis.png" alt="Analyse financière et étude des indicateurs de gestion" />
             <figcaption>Conseil, analyse et prise de décision</figcaption>
           </figure>
           <div>
@@ -444,7 +442,7 @@ function Home() {
             <p>ATTIC SAS met ces expertises en dialogue pour vous aider à mieux comprendre votre situation, explorer vos options et définir une démarche adaptée à vos objectifs.</p>
             <Link className="text-link" to="/about">Découvrir le Groupe <ChevronRight /></Link>
           </div>
-          <figure className="two-col-image"><img src="/images/corporate-african-2.jpg" alt="Professionnels noirs en échange dans un bureau" /></figure>
+          <figure className="two-col-image"><img src="/images/team-values.png" alt="Équipe engagée autour d'une vision commune" /></figure>
         </div>
       </section>
 
@@ -542,7 +540,7 @@ function About() {
   return (
     <PageShell eyebrow="Le Groupe" title="Des compétences au service des projets qui comptent." intro="ATTIC SAS associe conseil en gestion, ingénierie financière et réglementaire au sein d’une approche transversale.">
       <section className="about-hero">
-        <img src="/images/corporate-african-4.jpg" alt="Professionnelle noire dans un bureau" />
+        <img src="/images/client-advisory.png" alt="Conseil stratégique auprès d'un décideur" />
         <div className="about-hero-overlay">
           <p className="eyebrow">À propos d’ATTIC</p>
           <h2>Structurer les décisions.<br />Faire grandir les projets.</h2>
@@ -551,7 +549,7 @@ function About() {
       <section className="section"><div className="container split"><div><p className="eyebrow">Notre identité</p><h2>Un partenaire engagé dans la durée.</h2><p className="lead">Le Groupe ATTIC réunit des compétences de gestion, de finance et de structuration autour d’une conviction commune : les organisations progressent lorsqu’elles comprennent leurs enjeux, maîtrisent leurs risques et choisissent leurs prochaines étapes avec méthode.</p><p>Notre accompagnement est conçu pour rester lisible, reproductible et adapté au contexte de chaque entreprise, institution ou porteur de projet.</p></div><div className="granary-card"><img src={emblem} alt="Emblème du grenier africain sur pilotis" /><h3>Un symbole de préservation et de transmission</h3><p>Comprendre ce qui existe, renforcer ce qui compte et préparer les décisions de demain.</p></div></div></section>
       <section className="section pale">
         <div className="container about-story">
-          <figure><img src="/images/corporate-black-partnership.jpg" alt="Professionnels noirs travaillant sur un projet commun" /></figure>
+          <figure><img src="/images/team-work.png" alt="Équipe ATTIC travaillant sur un dossier en commun" /></figure>
           <div>
             <p className="eyebrow">Notre histoire et notre parcours</p>
             <h2>Une vision née de la complexité des décisions.</h2>
@@ -614,17 +612,17 @@ function About() {
         <div className="container">
           <div className="section-heading row"><div><p className="eyebrow">Pourquoi choisir ATTIC</p><h2>Un accompagnement exigeant, lisible et adapté.</h2></div></div>
           <div className="why-grid">
-            <article><img src="/images/corporate-african-2.jpg" alt="Équipe noire engagée dans un échange professionnel" /><div><span>01</span><h3>Engagé à vos côtés</h3><p>Une écoute attentive du projet, du contexte et des contraintes réelles.</p></div></article>
-            <article><img src="/images/corporate-black-team-2.jpg" alt="Professionnelle noire travaillant avec exigence" /><div><span>02</span><h3>Exigeant sur la méthode</h3><p>Des analyses structurées, des hypothèses explicites et des livrables convenus.</p></div></article>
-            <article><img src="/images/corporate-african-4.jpg" alt="Professionnelle noire organisée dans son travail" /><div><span>03</span><h3>Orienté vers l’action</h3><p>Des options compréhensibles et des prochaines étapes réalistes.</p></div></article>
-            <article><img src="/images/corporate-african-6.jpg" alt="Professionnel noir travaillant sur un dossier en entreprise" /><div><span>04</span><h3>Digne de confiance</h3><p>Une relation professionnelle fondée sur la clarté, la responsabilité et la confidentialité.</p></div></article>
+            <article><img src="/images/partnership-hands.png" alt="Engagement et alliance durable" /><div><span>01</span><h3>Engagé à vos côtés</h3><p>Une écoute attentive du projet, du contexte et des contraintes réelles.</p></div></article>
+            <article><img src="/images/executive-detail.png" alt="Exigence dans les détails" /><div><span>02</span><h3>Exigeant sur la méthode</h3><p>Des analyses structurées, des hypothèses explicites et des livrables convenus.</p></div></article>
+            <article><img src="/images/time-management.png" alt="Organisation dans le temps" /><div><span>03</span><h3>Orienté vers l’action</h3><p>Des options compréhensibles et des prochaines étapes réalistes.</p></div></article>
+            <article><img src="/images/client-handshake.png" alt="Relation de confiance professionnelle" /><div><span>04</span><h3>Digne de confiance</h3><p>Une relation professionnelle fondée sur la clarté, la responsabilité et la confidentialité.</p></div></article>
           </div>
         </div>
       </section>
       <section className="section environment-section">
         <div className="container two-col">
           <div><p className="eyebrow">Environnement</p><h2>Une politique pour GROUPE ATTIC et ATTIC SAS.</h2><p>Le Groupe place la préservation du grenier africain au cœur de sa vision : protéger ce qui nourrit, ce qui construit et ce qui se transmet.</p><Link className="text-link" to="/legal#environmental-policy">Lire la politique environnementale et écologique <ChevronRight size={16} /></Link></div>
-          <figure className="environment-image"><img src="/images/corporate-black-partnership.jpg" alt="Professionnels noirs en échange autour d'une relation durable" /></figure>
+          <figure className="environment-image"><img src="/images/team-values.png" alt="Préservation, transmission et coopération" /></figure>
         </div>
       </section>
       <section className="about-cta"><div className="container"><div><p className="eyebrow">Construisons la suite</p><h2>Votre projet mérite une lecture claire et exigeante.</h2></div><ContactLink>Échanger avec notre équipe</ContactLink></div></section>
@@ -672,11 +670,11 @@ function Expertise() {
   const selectedService = services.find(item => item.id === slug)
   if (slug && !selectedProgram && !selectedService) return <NotFound />
   return <PageShell eyebrow="Nos expertises" title={selectedService?.title ?? selectedProgram?.title ?? 'Conseiller. Structurer. Faire avancer.'} intro={selectedService ? selectedService.summary : selectedProgram ? selectedProgram.summary : 'Trois domaines d’expertise complémentaires, ainsi que des programmes d’accompagnement et de formation.'}>
-    {selectedService ? <ServiceDetail service={selectedService} /> :     selectedProgram ? <section className="section"><div className="container two-col"><div><p className="eyebrow">Programme ATTIC</p><h2>{selectedProgram.title}, adapté à vos objectifs.</h2><p>{selectedProgram.details}</p><p>Le format, le calendrier et les modalités sont définis après un échange de cadrage.</p><ContactLink>Demander des informations</ContactLink></div><figure className="program-detail-image"><img src={selectedProgram.image} alt={selectedProgram.id === 'training' ? 'Professionnels participant à une formation en entreprise' : 'Professionnels engagés dans une séance de coaching'} /></figure></div></section> :
+    {selectedService ? <ServiceDetail service={selectedService} /> : selectedProgram ? <section className="section"><div className="container two-col"><div><p className="eyebrow">Programme ATTIC</p><h2>{selectedProgram.title}, adapté à vos objectifs.</h2><p>{selectedProgram.details}</p><p>Le format, le calendrier et les modalités sont définis après un échange de cadrage.</p><ContactLink>Demander des informations</ContactLink></div><div className="quote-card"><span>Notre approche</span><blockquote>Un contenu utile, défini à partir des situations concrètes rencontrées par vos équipes.</blockquote></div></div></section> :
       <>
         <section className="expertise-menu"><div className="container">{services.map(item => <a key={item.id} href={`#${item.id}`}>{item.title}</a>)}{programmes.map(item => <Link key={item.id} to={`/expertise/${item.id}`}>{item.title}</Link>)}</div></section>
         <section className="section"><div className="container expertise-list">{services.map((item, i) => <article id={item.id} key={item.id}><span>0{i + 1}</span><div><h2>{item.title}</h2><p>{item.description}</p><h3>Selon votre besoin, nous pouvons notamment travailler sur :</h3><ul>{item.deliverables.map(text => <li key={text}>{text}</li>)}</ul><Link className="button outline" to={`/expertise/${item.id}`}>Découvrir cette expertise</Link></div></article>)}</div></section>
-        <section className="section pale"><div className="container"><div className="section-heading"><p className="eyebrow">Programmes complémentaires</p><h2>Apprendre et avancer avec les bonnes ressources.</h2></div><div className="card-grid three programmes-grid">{programmes.map((item, i) => <article className="simple-card programme-card" key={item.id}><img src={item.image} alt={item.id === 'training' ? 'Professionnels participant à une formation en entreprise' : 'Professionnels engagés dans une séance de coaching'} /><div className="programme-card-content"><span className="offer-number">0{i + 1}</span><h3>{item.title}</h3><p>{item.summary}</p><Link className="text-link" to={`/expertise/${item.id}`}>Découvrir <ChevronRight /></Link></div></article>)}</div></div></section>
+        <section className="section pale"><div className="container"><div className="section-heading"><p className="eyebrow">Programmes complémentaires</p><h2>Apprendre et avancer avec les bonnes ressources.</h2></div><div className="card-grid three programmes-grid">{programmes.map((item, i) => <article className="simple-card programme-card" key={item.id}><img src="/images/training-session.png" alt={item.id === 'training' ? 'Session de formation professionnelle' : 'Séance de coaching avec une équipe'} /><div className="programme-card-content"><span className="offer-number">0{i + 1}</span><h3>{item.title}</h3><p>{item.summary}</p><Link className="text-link" to={`/expertise/${item.id}`}>Découvrir <ChevronRight /></Link></div></article>)}</div></div></section>
       </>}
   </PageShell>
 }
@@ -685,7 +683,7 @@ function ServiceDetail({ service }: { service: (typeof services)[number] }) {
   return <>
     <section className="section service-intro">
       <div className="container service-lead">
-        <figure className="photo-frame"><img src={service.image} alt={service.imageAlt} /><figcaption>Visuel professionnel libre de droits</figcaption></figure>
+        <figure className="photo-frame"><img src={service.image} alt={service.imageAlt} /><figcaption>Photo d’illustration · Unsplash</figcaption></figure>
         <div><p className="eyebrow">Ce que recouvre cette expertise</p><h2>Un accompagnement cadré autour de votre situation.</h2><p>{service.description}</p><p>Les sujets ci-dessous sont des exemples de travaux possibles. Le périmètre, les livrables et les responsabilités d’ATTIC doivent être confirmés dans la proposition propre à chaque mission.</p><Link className="button outline" to="/diagnostic">Préparer un diagnostic</Link> <ContactLink>Décrire mon besoin</ContactLink></div>
       </div>
     </section>
@@ -736,7 +734,7 @@ function Offers() {
       ['Accompagnement dans la durée', 'Soutenir la mise en œuvre, les arbitrages et le suivi des prochaines étapes.'],
     ].map(([title, text], i) => <article className="offer-card" key={title}><span className="offer-number">0{i + 1}</span><h2>{title}</h2><p>{text}</p><strong>Proposition sur mesure</strong><Link className="button outline" to="/contact">Échanger sur votre projet</Link></article>)}</div></div></section>
     {publishedPackages.length > 0 && <section className="section"><div className="container"><div className="section-heading"><p className="eyebrow">Nos forfaits</p><h2>Des accompagnements structurés.</h2></div><div className="offers-grid">{publishedPackages.map(item => <article className="offer-card" key={item.id} style={{ borderTopColor: item.colour }}><h2>{item.name}</h2><p>{item.tagline}</p><strong>{item.targetClient}</strong><Link className="button outline" to={`/offers/${item.slug}`}>Découvrir <ArrowRight size={16} /></Link></article>)}</div></div></section>}
-    <section className="section pale"><div className="container offer-extra"><article><img className="offer-feature-image" src="/images/corporate-african-6.jpg" alt="Professionnels noirs préparant un projet d'investissement" /><p className="eyebrow">Diaspora</p><h2>Préparer un projet d’investissement avec méthode.</h2><p>Nous pouvons aider à clarifier les objectifs, organiser les premières analyses et identifier les questions à traiter avant de décider. Les services et le périmètre sont définis au cas par cas.</p><Link className="text-link" to="/offers/diaspora">En savoir plus <ChevronRight /></Link></article><article><img className="offer-feature-image" src="/images/diagnostic-management.png" alt="Professionnels noirs participant à une formation" /><p className="eyebrow">Développement des compétences</p><h2>Coaching & formation</h2><p>Des formats ciblés, construits à partir des besoins des dirigeants et des équipes.</p><div><Link to="/expertise/coaching">Coaching</Link><Link to="/expertise/training">Formation</Link></div></article></div></section>
+    <section className="section pale"><div className="container offer-extra"><article><img className="offer-feature-image" src="/images/diaspora-investment.png" alt="Projet d'investissement depuis la diaspora" /><p className="eyebrow">Diaspora</p><h2>Préparer un projet d’investissement avec méthode.</h2><p>Nous pouvons aider à clarifier les objectifs, organiser les premières analyses et identifier les questions à traiter avant de décider. Les services et le périmètre sont définis au cas par cas.</p><Link className="text-link" to="/offers/diaspora">En savoir plus <ChevronRight /></Link></article><article><img className="offer-feature-image" src="/images/training-session.png" alt="Formation professionnelle avec une équipe" /><p className="eyebrow">Développement des compétences</p><h2>Coaching & formation</h2><p>Des formats ciblés, construits à partir des besoins des dirigeants et des équipes.</p><div><Link to="/expertise/coaching">Coaching</Link><Link to="/expertise/training">Formation</Link></div></article></div></section>
     <section className="section"><div className="container"><p className="eyebrow">Comment ça fonctionne</p><h2>Un processus simple et transparent.</h2><div className="process"><span>Échange initial</span><ChevronRight /><span>Analyse du besoin</span><ChevronRight /><span>Proposition écrite</span><ChevronRight /><span>Accord avant mission</span></div><div className="rules"><p>Une demande d’information n’engage ni le client ni ATTIC SAS. Toute prestation fait l’objet d’un périmètre, de conditions et d’honoraires validés par écrit avant son démarrage.</p></div></div></section>
     <section className="section"><div className="container"><OfferFinder /></div></section>
   </PageShell>
@@ -797,7 +795,7 @@ function Diagnostic() {
 
   return <PageShell eyebrow="Outil de préparation" title="Préparer un diagnostic, étape par étape." intro="Quelques questions pour organiser votre réflexion et repérer les informations utiles avant un premier échange.">
     <section className="section"><div className="container diagnostic-layout">
-      <div className="diagnostic-intro"><img className="diagnostic-feature-image" src="/images/corporate-african-4.jpg" alt="Professionnelle noire préparant un diagnostic en bureau" /><p className="eyebrow">Un repère, pas un avis</p><h2>Clarifiez votre demande avant de décider.</h2><p>Ce parcours ne réalise pas un diagnostic professionnel et ne transmet aucune réponse. Vos choix restent dans cette page et sont effacés lorsque vous la quittez.</p><p>Ne saisissez aucune information personnelle, confidentielle ou financière dans cet outil.</p></div>
+      <div className="diagnostic-intro"><img className="diagnostic-feature-image" src="/images/diagnostic-management.png" alt="Échange professionnel pour préparer un diagnostic de gestion" /><p className="eyebrow">Un repère, pas un avis</p><h2>Clarifiez votre demande avant de décider.</h2><p>Ce parcours ne réalise pas un diagnostic professionnel et ne transmet aucune réponse. Vos choix restent dans cette page et sont effacés lorsque vous la quittez.</p><p>Ne saisissez aucune information personnelle, confidentielle ou financière dans cet outil.</p></div>
       {stepIndex < steps.length ? <div className="diagnostic-panel">
         <p className="eyebrow">{locale === 'en' ? `Stage ${stepIndex + 1} of ${steps.length}` : locale === 'es' ? `Etapa ${stepIndex + 1} de ${steps.length}` : `Étape ${stepIndex + 1} sur ${steps.length}`}</p><progress value={stepIndex + 1} max={steps.length} aria-label={locale === 'en' ? `Stage ${stepIndex + 1} of ${steps.length}` : locale === 'es' ? `Etapa ${stepIndex + 1} de ${steps.length}` : `Étape ${stepIndex + 1} sur ${steps.length}`} />
         <fieldset><legend>{currentStep.title}</legend>{currentStep.options.map(([value, label]) => <label className="diagnostic-option" key={value}><input type="radio" name={currentStep.key} value={value} checked={answers[currentStep.key] === value} onChange={event => setAnswers(previous => ({ ...previous, [currentStep.key]: event.target.value }))} /><span>{label}</span></label>)}</fieldset>
@@ -817,7 +815,7 @@ function OfferDetail() {
   const { slug } = useParams()
   if (slug === 'diaspora') {
     return <PageShell eyebrow="Accompagnement dédié" title="Diaspora : donner un cadre clair à vos projets en Afrique." intro="Un premier échange pour clarifier vos objectifs, vos questions et les prochaines étapes à instruire.">
-      <section className="section"><div className="container diaspora-layout"><figure><img src="/images/corporate-african-6.jpg" alt="Professionnels préparant un projet d'investissement depuis la diaspora" /></figure><div><p className="eyebrow">De l’idée au cadrage</p><h2>Avancer avec une vision structurée du projet.</h2><p>Un projet d’investissement implique des choix de stratégie, de financement, d’organisation et de cadre juridique. ATTIC SAS peut vous aider à organiser ces questions et à préparer les décisions, dans le périmètre convenu avec vous.</p><ul><li>Clarifier les objectifs et les hypothèses</li><li>Identifier les informations et interlocuteurs à réunir</li><li>Organiser les étapes d’analyse et de décision</li></ul><p>La faisabilité, les rendements et les financements ne sont jamais garantis ; ils doivent être étudiés au regard de chaque situation.</p><ContactLink>Prendre contact</ContactLink></div></div></section>
+      <section className="section"><div className="container diaspora-layout"><figure><img src="/images/diaspora-investment.png" alt="Projet d'investissement depuis la diaspora" /></figure><div><p className="eyebrow">De l’idée au cadrage</p><h2>Avancer avec une vision structurée du projet.</h2><p>Un projet d’investissement implique des choix de stratégie, de financement, d’organisation et de cadre juridique. ATTIC SAS peut vous aider à organiser ces questions et à préparer les décisions, dans le périmètre convenu avec vous.</p><ul><li>Clarifier les objectifs et les hypothèses</li><li>Identifier les informations et interlocuteurs à réunir</li><li>Organiser les étapes d’analyse et de décision</li></ul><p>La faisabilité, les rendements et les financements ne sont jamais garantis ; ils doivent être étudiés au regard de chaque situation.</p><ContactLink>Prendre contact</ContactLink></div></div></section>
     </PageShell>
   }
   const packageRecord = packages.find(item => item.slug === slug)
@@ -899,7 +897,7 @@ function Resources() {
     return <PageShell eyebrow={guideEyebrow} title={guide.title} intro={guide.summary}>
       <section className="section">
         <div className="container resource-article">
-          <figure className="photo-frame resource-photo"><img src={guide.image} alt="Professionnels noirs travaillant dans un bureau" /><figcaption>Visuel professionnel libre de droits</figcaption></figure>
+          <figure className="photo-frame resource-photo"><img src={guide.image} alt="Scène de travail professionnelle, image d’illustration" /><figcaption>Photo d’illustration · Unsplash</figcaption></figure>
           <div className="resource-copy">
             <p className="resource-disclaimer">Repères généraux à visée informative. Ils ne constituent ni un conseil personnalisé ni une prestation confirmée d’ATTIC.</p>
             {guide.sections.map(([heading, text]) => <article key={heading}><h2>{heading}</h2><p>{text}</p></article>)}
@@ -915,7 +913,7 @@ function Resources() {
   }
   return <PageShell eyebrow="Centre de ressources" title="Des repères pour mieux préparer vos décisions." intro="Des guides pratiques d’information générale pour structurer un besoin, préparer un projet et savoir quelles questions poser.">
     <section className="section"><div className="container"><p className="resource-disclaimer">Ces ressources sont informatives et ne remplacent pas un conseil professionnel adapté à votre situation. Les photos sont illustratives et ne représentent pas nécessairement les équipes ou les locaux d’ATTIC.</p>
-      <div className="resource-grid">{resourceGuides.map(guideItem => <article className="resource-card" key={guideItem.slug}><Link to={`/resources/${guideItem.slug}`}><img src={guideItem.image} alt="Professionnels noirs dans un environnement d'entreprise" /><div className="resource-card-content"><span className="eyebrow">{guideItem.category}</span><h2>{guideItem.title}</h2><p>{guideItem.summary}</p><span className="text-link">Lire le guide <ChevronRight size={16} /></span></div></Link></article>)}</div>
+      <div className="resource-grid">{resourceGuides.map(guideItem => <article className="resource-card" key={guideItem.slug}><Link to={`/resources/${guideItem.slug}`}><img src={guideItem.image} alt="Scène de travail professionnelle, image d’illustration" /><div className="resource-card-content"><span className="eyebrow">{guideItem.category}</span><h2>{guideItem.title}</h2><p>{guideItem.summary}</p><span className="text-link">Lire le guide <ChevronRight size={16} /></span></div></Link></article>)}</div>
     </div></section>
   </PageShell>
 }
