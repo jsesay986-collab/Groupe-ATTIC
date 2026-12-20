@@ -201,7 +201,7 @@ function shouldNoIndex(pathname: string) {
   return false
 }
 
-const resourceGuides: { slug: string; category: string; title: string; summary: string; image: string; sections: [string, string][]; checklist: string[]; source?: string; sourceLabel?: string }[] = [
+const resourceGuides: { slug: string; category: string; title: string; summary: string; image: string; additionalImages?: string[]; sections: [string, string][]; checklist: string[]; source?: string; sourceLabel?: string }[] = [
   {
     slug: 'diagnostic-de-gestion',
     category: 'Gestion',
@@ -251,7 +251,7 @@ const resourceGuides: { slug: string; category: string; title: string; summary: 
     category: 'Méthode',
     title: 'Bien cadrer une mission de conseil',
     summary: 'Savoir quoi demander et quoi vérifier dans une proposition d’accompagnement.',
-    image: '/images/team-collaboration.webp',
+    image: '/images/client-advisory.png',
     sections: [
       ['Décrire le besoin et le contexte', 'Une demande claire distingue le problème, les effets constatés, les parties concernées et le résultat attendu. Signalez les contraintes de calendrier, les règles de confidentialité et les travaux déjà réalisés.'],
       ['Définir les livrables et les limites', 'Une proposition utile précise ce qui sera remis, ce qui ne l’est pas, les hypothèses de travail, les contributions attendues du client et les conditions de modification du périmètre.'],
@@ -265,7 +265,8 @@ const resourceGuides: { slug: string; category: string; title: string; summary: 
     category: 'Investissement',
     title: 'Préparer un projet d’investissement depuis la diaspora',
     summary: 'Organiser les informations et les vérifications avant de transférer des fonds ou de s’engager.',
-    image: '/images/financial-planning.webp',
+    image: '/images/diaspora-investment.png',
+    additionalImages: ['/images/new-project-notebook.png'],
     sections: [
       ['Préciser le projet et les objectifs', 'Indiquez le pays, le secteur, l’horizon, le niveau d’implication recherché et les résultats attendus. Distinguez l’investissement patrimonial, l’activité opérationnelle et le projet familial.'],
       ['Vérifier le terrain et les partenaires', 'Identifiez les interlocuteurs locaux, leurs rôles, les références vérifiables, les autorisations et les responsabilités. Prévoyez des contrôles indépendants adaptés au risque.'],
@@ -897,7 +898,7 @@ function Resources() {
     return <PageShell eyebrow={guideEyebrow} title={guide.title} intro={guide.summary}>
       <section className="section">
         <div className="container resource-article">
-          <figure className="photo-frame resource-photo"><img src={guide.image} alt="Scène de travail professionnelle, image d’illustration" /><figcaption>Photo d’illustration · Unsplash</figcaption></figure>
+          <figure className="photo-frame resource-photo">{[guide.image, ...(guide.additionalImages ?? [])].length > 1 ? <div className="resource-image-pair">{[guide.image, ...(guide.additionalImages ?? [])].map(image => <img key={image} src={image} alt="Illustration du projet" />)}</div> : <img src={guide.image} alt="Scène de travail professionnelle, image d’illustration" />}<figcaption>Photo d’illustration · Unsplash</figcaption></figure>
           <div className="resource-copy">
             <p className="resource-disclaimer">Repères généraux à visée informative. Ils ne constituent ni un conseil personnalisé ni une prestation confirmée d’ATTIC.</p>
             {guide.sections.map(([heading, text]) => <article key={heading}><h2>{heading}</h2><p>{text}</p></article>)}
@@ -913,7 +914,7 @@ function Resources() {
   }
   return <PageShell eyebrow="Centre de ressources" title="Des repères pour mieux préparer vos décisions." intro="Des guides pratiques d’information générale pour structurer un besoin, préparer un projet et savoir quelles questions poser.">
     <section className="section"><div className="container"><p className="resource-disclaimer">Ces ressources sont informatives et ne remplacent pas un conseil professionnel adapté à votre situation. Les photos sont illustratives et ne représentent pas nécessairement les équipes ou les locaux d’ATTIC.</p>
-      <div className="resource-grid">{resourceGuides.map(guideItem => <article className="resource-card" key={guideItem.slug}><Link to={`/resources/${guideItem.slug}`}><img src={guideItem.image} alt="Scène de travail professionnelle, image d’illustration" /><div className="resource-card-content"><span className="eyebrow">{guideItem.category}</span><h2>{guideItem.title}</h2><p>{guideItem.summary}</p><span className="text-link">Lire le guide <ChevronRight size={16} /></span></div></Link></article>)}</div>
+      <div className="resource-grid">{resourceGuides.map(guideItem => <article className="resource-card" key={guideItem.slug}><Link to={`/resources/${guideItem.slug}`}>{[guideItem.image, ...(guideItem.additionalImages ?? [])].length > 1 ? <div className="resource-image-pair">{[guideItem.image, ...(guideItem.additionalImages ?? [])].map(image => <img key={image} src={image} alt="Illustration du projet" />)}</div> : <img src={guideItem.image} alt="Scène de travail professionnelle, image d’illustration" />}<div className="resource-card-content"><span className="eyebrow">{guideItem.category}</span><h2>{guideItem.title}</h2><p>{guideItem.summary}</p><span className="text-link">Lire le guide <ChevronRight size={16} /></span></div></Link></article>)}</div>
     </div></section>
   </PageShell>
 }

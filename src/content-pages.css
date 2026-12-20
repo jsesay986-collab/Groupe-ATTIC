@@ -111,6 +111,17 @@
   object-fit: cover;
 }
 
+.resource-image-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px;
+  overflow: hidden;
+}
+
+.resource-photo .resource-image-pair img {
+  height: 420px;
+}
+
 .resource-card-content {
   padding: 24px;
 }
@@ -345,6 +356,10 @@
 
   .photo-frame img,
   .resource-photo img {
+    height: 260px;
+  }
+
+  .resource-photo .resource-image-pair img {
     height: 260px;
   }
 
